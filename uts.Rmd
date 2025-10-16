@@ -1,0 +1,107 @@
+---
+title: "Untitled"
+output: html_document
+date: "2025-10-10"
+---
+```{r}
+library(readxl)
+table1 <- read_excel("table1.xlsx")
+table2 <- read_excel("table2.xlsx")
+table3 <- read_excel("table22.xlsx")
+table4= read.csv("Jumlah Kendaraan Bermotor Menurut Provinsi dan Jenis Kendaraan (unit), 2022.csv")
+```
+
+```{r}
+row.names(table1)=table1$...1
+row.names(table2)=table2$...1
+
+```
+
+```{r}
+table11=table1[c("muda (18-25)","dewasa(26-40)","Tua(>40)")]
+
+table31=table3[c("moisterizer","sunscreen","serum","cleanser")]
+tab41=table4[1:34,]
+tab42=tab41[2:5]
+```
+
+
+```{r}
+row.names(table11)=table1$...1
+row.names(tab42)=tab41$Provinsi
+```
+
+```{r}
+library(writexl)
+```
+
+```{r}
+write.csv(table11,"table11.csv")
+write.csv(tab42,"tab42.csv")
+```
+
+
+```{r}
+library(FactoMineR)
+library(factoextra)
+library(ca)
+```
+
+```{r}
+result1 = ca(table11)
+```
+
+
+```{r}
+
+result2 = ca(tab42)
+```
+
+```{r}
+fviz_ca_biplot(result1) 
+```
+
+```{r}
+eig <- get_eigenvalue(result1)
+eig
+
+# visualize eigenvalues
+fviz_eig(result1)
+```
+
+```{r}
+row.profiles1 <- get_ca_row(result1)
+row.profiles1
+col.profiles1 <- get_ca_col(result1)
+col.profiles1
+```
+
+```{r}
+fviz_ca_row(result1)
+fviz_ca_col(result1)
+```
+
+```{r}
+eig2 <- get_eigenvalue(result2)
+eig2
+
+# visualize eigenvalues
+fviz_eig(result2)
+```
+
+```{r}
+row.profiles2 <- get_ca_row(result2)
+row.profiles2
+col.profiles2 <- get_ca_col(result2)
+col.profiles2
+```
+
+```{r}
+fviz_ca_row(result2)
+fviz_ca_col(result2)
+```
+
+```{r}
+fviz_ca_biplot(result2) 
+```
+
