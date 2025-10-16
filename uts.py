@@ -86,7 +86,7 @@ Setelah melakukan CA pada tabel pertama, akan dilihat nilai eigen dari hasil CA 
 st.image("eigt1.png")
 st.image('eig1.png')
 st.write('''
-Jadi chart tersebut menunjukan seberapa banyak variance dari data yang dijelaskan setiap dimensi, 
+Jadi chart dan tabel tersebut menunjukan seberapa banyak variance dari data yang dijelaskan setiap dimensi, 
 jadi bisa dilihat bahwa dimensi pertama menjelaskan 97.8% dari variance data, dan dimenso kedua menjelaskan 2.2% dari variance data.
 ''')
 
@@ -132,6 +132,11 @@ Selanjutnya akan dilihat niali eigenya dari hasil CA
 ''')
 st.image("eigt2.png")
 st.image("eig2.png")
+st.write('''
+Jadi chart dan tabel tersebut menunjukan seberapa banyak variance dari data yang dijelaskan setiap dimensi, 
+jadi bisa dilihat bahwa dimensi pertama menjelaskan 82.76% dari variance data, dan dimenso kedua menjelaskan 11.97% dari variance data dan dimensi ketiga menjelaskan 5.27% dari varians data.
+''')
+
 
 st.write('''
 Untuk melihat relasi antara kedua variabel kategorik dari tabel kedua, akan digunakan biplot dari hasil dari CA yang telah dilakukan.
