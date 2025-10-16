@@ -42,7 +42,7 @@ tab1
 
 st.markdown('''
 selanjutnya tabel kedua merupakan tabel berisi Jumlah Kendaraan Bermotor Menurut Provinsi dan Jenis Kendaraan (unit) dari tahun 2022, 
-data ini didapatkan dari BPS pusat. 
+data ini didapatkan dari website BPS pusat. 
             berikut linknya: https://www.bps.go.id/id/statistics-table/3/VjJ3NGRGa3dkRk5MTlU1bVNFOTVVbmQyVURSTVFUMDkjMyMwMDAw/jumlah-kendaraan-bermotor-menurut-provinsi-dan-jenis-kendaraan--unit-.html?year=2022
 
             table4= read.csv("Jumlah Kendaraan Bermotor Menurut Provinsi dan Jenis Kendaraan (unit), 2022.csv")
@@ -180,4 +180,5 @@ st.write('''
 - fokuskan setiap produk skincare kepada demografik utamanya
 - jika suatu produk tidak memiliki demografik utama, pilih salah demografik yang sering membelinya dan jadikan demografik tersebut demografik utama.
 - Jika ingin memperluas demografik suatu produk, buat produk baru yang fokus pada demografik yang diinginkan 
+
 ''')
